@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "language-ai-page-by-page"
+version = "0.1.0"
+description = "Hands-on implementations and notes for LLM concepts"
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+language-ai = "language_ai_page_by_page.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/language_ai_page_by_page"]
