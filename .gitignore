@@ -1,0 +1,24 @@
+# Virtual environments & uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing & caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter & macOS
+.ipynb_checkpoints/
+.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
